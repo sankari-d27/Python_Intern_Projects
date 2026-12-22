@@ -1,0 +1,12 @@
+[
+    {
+        "task_id": 1,
+        "title": "Daily Attendance",
+        "completed": true
+    },
+    {
+        "task_id": 2,
+        "title": "Daily Task",
+        "completed": false
+    }
+]
